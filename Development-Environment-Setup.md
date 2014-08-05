@@ -42,6 +42,6 @@ ROMA uses the tomcat7 servlet engine. Since the CoLab platform is using the same
 SHOW GLOBAL VARIABLES LIKE 'PORT';
 ```
 
-4.) Install roma-core by going to the respective directory and executing: `mvn compile package install`
+4.) Install roma-core by going to the `core` directory and executing: `mvn compile package install`
 
 5.) Deploy the roma-server using `mvn compile package tomcat7:deploy` If the deployment fails due to tests use the option `-Dmaven.test.skip=true`.
