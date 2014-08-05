@@ -14,6 +14,7 @@
 ROMA uses the tomcat7 servlet engine. Since the CoLab platform is using the same servlet engine and is mainly developed side-by-side with ROMA we will use the tomcat7 instance that comes with Liferay for this guide. Please note, if you want to use an independent tomcat7 instance steps will slightly differ from what is presented here.
 
 1.) The Liferay tomcat instance comes without the manager webapp that we will use for deployment. Therefore shut down your instance download a fresh tomcat from http://tomcat.apache.org/download-70.cgi and copy the `webapps/manager` folder to your already existing one. You can deleted the rest of the downloaded files as they will not be needed anymore.
+
 2.) Configure the default admin user for your tomcat manager application in order to be able to deploy later on without additional configuration. Therefore modify `config/tomcat-users.xml` and add:
 
 ```xml
