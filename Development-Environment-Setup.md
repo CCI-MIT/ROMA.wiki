@@ -45,3 +45,5 @@ SHOW GLOBAL VARIABLES LIKE 'PORT';
 4.) Install roma-core by going to the `core` directory and executing: `mvn compile package install`
 
 5.) Deploy the roma-server using `mvn compile package tomcat7:deploy` If the deployment fails due to tests use the option `-Dmaven.test.skip=true`.
+
+6.) You should be able to access [http://localhost:8080/roma-server/](http://localhost:8080/roma-server/) at this time showing a simple administration interface for ROMA.
