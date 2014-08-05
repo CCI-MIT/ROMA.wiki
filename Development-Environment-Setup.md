@@ -44,6 +44,8 @@ SHOW GLOBAL VARIABLES LIKE 'PORT';
 
 4.) Install roma-core by going to the `core` directory and executing: `mvn compile package install`
 
-5.) Deploy the roma-server using `mvn compile package tomcat7:deploy` If the deployment fails due to tests use the option `-Dmaven.test.skip=true`.
+5.) Go to the `client` directory and execute `mvn compile package dependency:copy-dependencies` with an optional `-Dmaven.test.skip=true` if tests fail. Copy all .jar files from `client/target/dependency` to your tomcat instance's `lib/ext` directory. Also copy client-1.3-SNAPSHOT.jar to `lib/ext`. Restart your tomcat instance.
 
-6.) You should be able to access [http://localhost:8080/roma-server/](http://localhost:8080/roma-server/) at this time showing a simple administration interface for ROMA.
+6.) Deploy the roma-server using `mvn compile package tomcat7:deploy` If the deployment fails due to tests use the option `-Dmaven.test.skip=true`.
+
+7.) You should be able to access [http://localhost:8080/roma-server/](http://localhost:8080/roma-server/) at this time showing a simple administration interface for ROMA.
