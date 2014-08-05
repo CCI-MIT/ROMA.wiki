@@ -30,4 +30,18 @@ ROMA uses the tomcat7 servlet engine. Since the CoLab platform is using the same
    <user username="admin" password="" roles="tomcat,manager,manager-gui,manager-script,manager-jmx,manager-status,admin-gui,admin-script"/>
 </tomcat-users>
 ```
-3.) Restart your tomcat server.
+3.) Restart your tomcat server. You should be able to access [http://localhost:8080/manager/html](http://localhost:8080/manager/html) at this time as `admin` and without a password.
+
+## Deploy the code
+1.) Clone the repository from [https://github.com/CCI-MIT/ROMA.git](https://github.com/CCI-MIT/ROMA.git).
+
+2.) Import the code into your IDE preferably using the provided maven files.
+
+3.) Review the file `server/src/main/java/resources/META-INF/spring/database.properties` and check that username, password, database and port are correct. You can check on which port your local mysql instance is running by executing:
+```sql
+SHOW GLOBAL VARIABLES LIKE 'PORT';
+```
+
+4.) Install roma-core by going to the respective directory and executing: `mvn compile package install`
+
+5.) Deploy the roma-server using `mvn compile package tomcat7:deploy` If the deployment fails due to tests use the option `-Dmaven.test.skip=true`.
