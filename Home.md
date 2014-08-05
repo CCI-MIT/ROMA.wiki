@@ -2,4 +2,9 @@ Welcome to the ROMA wiki!
 
 Here, you find useful information and resources regarding the development of ROMA.
 
-Get started with the [Development Environment Setup](https://github.com/CCI-MIT/ROMA/wiki/Development-Environment-Setup)!
+ROMA currently combines three different models:
+* [MIT Composite Model](wiki/Models:-MIT-Composite-Model)
+* [Stanford EMF 27](wiki/Models:-Stanford-EMF-27)
+* [Climate Interactive EnROADS](wiki/Models:-Stanford-EMF-27)
+
+Get started with the [Development Environment Setup](wiki/Development-Environment-Setup)!
