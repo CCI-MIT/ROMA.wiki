@@ -18,15 +18,15 @@ ROMA uses the tomcat7 servlet engine. Since the CoLab platform is using the same
 
 ```xml
 <tomcat-users>
-<role rolename="manager-gui"/>
- <role rolename="manager-script"/>
- <role rolename="manager-jmx"/>
- <role rolename="manager-status"/>
- <role rolename="admin-gui"/>
- <role rolename="admin-script"/>
- <role rolename="manager"/>
-<role rolename="tomcat"/>
+   <role rolename="manager-gui"/>
+   <role rolename="manager-script"/>
+   <role rolename="manager-jmx"/>
+   <role rolename="manager-status"/>
+   <role rolename="admin-gui"/>
+   <role rolename="admin-script"/>
+   <role rolename="manager"/>
+   <role rolename="tomcat"/>
 
-<user username="admin" password="" roles="tomcat,manager,manager-gui,manager-script,manager-jmx,manager-status,admin-gui,admin-script"/>
+   <user username="admin" password="" roles="tomcat,manager,manager-gui,manager-script,manager-jmx,manager-status,admin-gui,admin-script"/>
 </tomcat-users>
 ```
