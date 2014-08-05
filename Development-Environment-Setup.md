@@ -49,3 +49,7 @@ SHOW GLOBAL VARIABLES LIKE 'PORT';
 6.) Deploy the roma-server using `mvn compile package tomcat7:deploy` If the deployment fails due to tests use the option `-Dmaven.test.skip=true`.
 
 7.) You should be able to access [http://localhost:8080/roma-server/](http://localhost:8080/roma-server/) at this time showing a simple administration interface for ROMA.
+
+## Configure your local Climate CoLab instance to use the local ROMA server (optional)
+
+1.) Modify `XCOLAB_BUNDLES_DIR/tomcat-[version number]/webapps/ROOT/WEB-INF/classes/portal-ext.properties` and set `edu.mit.roma.address=http://localhost:8080/roma-server`. Restart your tomcat instance.
