@@ -2,3 +2,9 @@
 1. JDK 7 (http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
 2. MySQL Server (http://dev.mysql.com/downloads/mysql/)
 3. Maven (http://maven.apache.org/download.cgi, On Mac OS X installable through homebrew: `brew install mvn`)
+# Setup for Development
+## Prepare Database
+1. Using mysql create a database called `simulation` with default char set `utf8` and default collation `utf8_general_ci`
+2. Create a new user with a password and access rights from your machine. For this guide we will use `msandbox@localhost` with password `msandbox`).
+3. Grant all rights on simulation to the user you created in the previous step.
+4. Import the SQL dump simulation.sql using the command line tool: `mysql -u msandbox -p simulation < ./simulation.sql`. (GUI MySQL Tools have proven to fail in this step so please stick to the command line tools)
