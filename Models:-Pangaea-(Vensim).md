@@ -19,6 +19,7 @@ pangaea_vensim
 2.) Edit paths in `pangaea_vensim/apache-tomcat-6.0.26/webapps/pangaea-servlet/WEB-INF/classes/pangaea.properties` to reflect your local system configuration.
 
 3.) Additionally, create `pangaea_vensim/apache-tomcat-6.0.26/bin/setenv.sh` and add `JAVA_HOME`, `JRE_HOME` and an additional `JAVA_OPTS="-Djava.library.path=<Path to Vensim>"` if needed.
+
 4.) Set an appropriate port in `pangaea_vensim/apache-tomcat-6.0.26/conf/server.xml` and start your tomcat instance.
 
 5.) At this time you should be able to access [http://localhost:<PANGAEA_PORT>/pangaea-servlet/rest/run/enroads](http://localhost:<PANGAEA_PORT>/pangaea-servlet/rest/run/enroads).
