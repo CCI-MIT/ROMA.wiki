@@ -7,7 +7,7 @@ Pangaea uses Java Native Interface (JNI) to run Vensim-based models which makes 
 For further documentation please visit [http://vensim.com/](http://vensim.com/).
 ***
 # Setup Pangaea [Linux Only]
-1.) Obtain the latest tar file from the Climate CoLab. If you are an external entity, you might purchase Vensim DLL (part of Vensim DSS) from [www.vensim.com](www.vensim.com). The folder structure as obtained from the CoLab should look like this:
+1.) Obtain the latest tar file from the Climate CoLab. If you are an external entity, you might purchase Vensim DLL (part of Vensim DSS) from [http://www.vensim.com](http://www.vensim.com). The folder structure as obtained from the CoLab should look like this:
 ```
 pangaea_vensim
    /apache-tomcat-6.0.26
