@@ -21,3 +21,14 @@ The workflow when an EMF simulation is requested can be divided into these steps
 3. Update all formulas in this workbook.
 4. Reed calculated values from workbook sheets that end with `_out`. 
 5. Return values.
+
+# Combination and Formatting of Excel Sheets
+The data derived from the EMF model is spread across a number of workbooks that have to be combined into one workbook to use it as input for the EMF implementation described above. The `EMFCombineSpreadsheetsUtil` utility in `roma-server/src/test/java/edu/mit/cci/roma/excel/utils` was created to combine this workbooks into a single workbook and refactor its formatting to reflect the specified format. The util can be compiled and executed using a local jre and is not part of a deployed webapp.
+
+The steps undertaken by this code are:
+
+1. Copy all sheets in all workbooks from a given directory in a combined workbook and name them appropriately.
+2. Create an Inputs_Inputs sheet.
+3. Create an output sheet for each sheet created in (1) with the same name and `_out` at the end. Fill this sheet with all model information from the sheet obtained from (1) and a lookup function for all values depending on the scenario specified in Inputs_Inputs.
+4. This worksheet is capable of looking up all variable/model values for a given scenario.
+5. Additionally this script will create three csv sheets.
