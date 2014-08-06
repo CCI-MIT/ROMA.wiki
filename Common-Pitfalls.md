@@ -1,5 +1,4 @@
 This site reflects common pitfalls and solutions.
-
 ***
 
 **Vensim Models do not work and the log shows `java.lang.UnsatisfiedLinkError: no vendll32 in java.library.path`.** 
