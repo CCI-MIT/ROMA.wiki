@@ -32,3 +32,26 @@ The steps undertaken by this code are:
 3. Create an output sheet for each sheet created in (1) with the same name and `_out` at the end. Fill this sheet with all model information from the sheet obtained from (1) and a lookup function for all values depending on the scenario specified in Inputs_Inputs.
 4. This worksheet is capable of looking up all variable/model values for a given scenario.
 5. Additionally this script will create three csv sheets.
+
+After a successful run of this code, the output will look similar to:
+
+```
+processing file: emf_excel/PriEnergyNoCarbon.xlsx
+processing file: emf_excel/Temperature.xlsx
+...
+Adding outputs to sheet: CarbonPrice_Sheet1
+Adding outputs to sheet: CO2Conc_Sheet1
+...
+```
+
+And should have generated the following files:
+
+```
+emf_combined
+   /emf_*_inputs.csv
+   /emf_*_outputs.csv
+   /emf_*_sim.csv
+   /emf_*.xlsx (can be renamed to .xls and opened in Excel)
+```
+
+These files can be used for creating a new ROMA simulation as described [here](../wiki/Create-new-Simulation).
