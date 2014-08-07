@@ -8,13 +8,15 @@ The code to add a new simulation to ROMA based on existing models and either a c
 
 This class is a unit test that will add the appropriate tuples to ROMA database in order to make the simulation available. It can be executed using maven: `mvn compile test -Dtest=CreateSimulations201402`.
 
-After this step, the command line will show an output similar to:
+Since this is a test, the successful output can be determined from the command line:
 
 ```
-TBD
+Results :
+
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
 ```
 
-The create and add different simulations copy `CreateSimulations201402` and edit the code to fit your model.
+To create and add different simulations copy `CreateSimulations201402` and edit the code to fit your model.
 
 # Add the simulation to the Climate CoLab
 
