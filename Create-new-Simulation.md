@@ -20,4 +20,4 @@ To create and add different simulations copy `CreateSimulations201402` and edit 
 
 # Add the simulation to the Climate CoLab
 
-TBD
+New simulations will be available to the CoLab platform automatically. If they do not show up in the models-admin overview they can be accessed by clicking on the previous model and increasing the ID in the URL.
