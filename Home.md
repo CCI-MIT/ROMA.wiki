@@ -9,4 +9,4 @@ ROMA currently combines three different models:
 
 Get started with the [Development Environment Setup](wiki/Development-Environment-Setup)!
 
-If your development environment is up and running you can [create new simulation](/Create-new-Simulation).
+If your development environment is up and running you can [create new simulation](Create-new-Simulation).
