@@ -29,4 +29,4 @@ Temperature increase
 2C=0.59340245;0.658988;0.69617677;0.7076764; ...
 ```
 
-6.) If you are running a local CoLab instance you might edit the latest simulation record for EnROADS in your database to reflect the local model instance URL.
+6.) If you are running a local CoLab instance you might edit the latest simulation record for EnROADS in your database to reflect the local model instance URL. (`default_simulation` table)
