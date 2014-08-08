@@ -1,4 +1,4 @@
-This site reflects common pitfalls and solutions.
+This site reflects common pitfalls and solutions. For other common pitfalls please refer to the [XColab Common Pitfalls](/CCI-MIT/XCoLab/wiki/Common-Pitfalls) site.
 ***
 
 **Vensim Models do not work and the log shows `java.lang.UnsatisfiedLinkError: no vendll32 in java.library.path`.** 
