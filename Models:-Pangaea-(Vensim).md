@@ -17,6 +17,7 @@ pangaea_vensim
 ```
 
 2.) Edit paths in `pangaea_vensim/apache-tomcat-6.0.26/webapps/pangaea-servlet/WEB-INF/classes/pangaea.properties` to reflect your local system configuration.
+Note that you should configure CoLab models (via the model paths) that should be run via Pangaea.
 
 3.) Additionally, create `pangaea_vensim/apache-tomcat-6.0.26/bin/setenv.sh` and add `JAVA_HOME` as well as `JRE_HOME`.
 
@@ -30,3 +31,14 @@ Temperature increase
 ```
 
 6.) If you are running a local CoLab instance you might edit the latest simulation record for EnROADS in your database to reflect the local model instance URL (`default_simulation` table).
+
+# Start/stop Pangaea vensim
+
+Pangaea is based on Apache Tomcat. To start the software simply execute
+'''
+sh pangaea_vensim/apache-tomcat-6.0.26/bin/startup.sh
+'''
+or 
+'''
+sh pangaea_vensim/apache-tomcat-6.0.26/bin/shutdown.sh
+'''
