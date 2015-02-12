@@ -22,7 +22,7 @@ pangaea_vensim
 
 4.) Set an appropriate port in `pangaea_vensim/apache-tomcat-6.0.26/conf/server.xml` and start your tomcat instance.
 
-5.) At this time you should be able to access [http://localhost:<PANGAEA_PORT>/pangaea-servlet/rest/run/enroads](http://localhost:<PANGAEA_PORT>/pangaea-servlet/rest/run/enroads) with an output similar to:
+5.) At this time you should be able to access [http://localhost:PANGAEA_PORT/pangaea-servlet/rest/run/enroads](http://localhost:PANGAEA_PORT/pangaea-servlet/rest/run/enroads) with an output similar to:
 
 ```
 Temperature increase 
