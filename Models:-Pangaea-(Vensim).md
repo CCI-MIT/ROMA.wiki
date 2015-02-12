@@ -35,10 +35,10 @@ Temperature increase
 # Start/stop Pangaea vensim
 
 Pangaea is based on Apache Tomcat. To start the software simply execute
-'''
+```
 sh pangaea_vensim/apache-tomcat-6.0.26/bin/startup.sh
-'''
+```
 or 
-'''
+```
 sh pangaea_vensim/apache-tomcat-6.0.26/bin/shutdown.sh
-'''
+```
